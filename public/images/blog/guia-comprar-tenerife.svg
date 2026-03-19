@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D0D0D"/>
+      <stop offset="50%" stop-color="#1A1A1A"/>
+      <stop offset="100%" stop-color="#0D0D0D"/>
+    </linearGradient>
+    <linearGradient id="gold-shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A017"/>
+      <stop offset="50%" stop-color="#F4D03F"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+    <linearGradient id="gold-subtle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4A017" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#B8860B" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="overlay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D0D0D" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#0D0D0D" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#0D0D0D" stop-opacity="0.95"/>
+    </linearGradient>
+    <clipPath id="key-clip">
+      <rect x="80" y="120" width="440" height="480" rx="20"/>
+    </clipPath>
+  </defs>
+  <!-- Background -->
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <!-- Decorative gold accent lines -->
+  <line x1="0" y1="0" x2="1280" y2="0" stroke="#B8860B" stroke-width="3"/>
+  <!-- Subtle gold radial glow -->
+  <ellipse cx="300" cy="360" rx="500" ry="400" fill="url(#gold-subtle)"/>
+  <!-- Left panel: abstract key illustration -->
+  <rect x="80" y="120" width="440" height="480" rx="20" fill="#1A1A1A" stroke="#B8860B" stroke-width="1" opacity="0.6"/>
+  <!-- Key icon - large, elegant -->
+  <g transform="translate(200, 200)" opacity="0.9">
+    <!-- Key head (circle) -->
+    <circle cx="100" cy="80" r="65" fill="none" stroke="url(#gold-shine)" stroke-width="3"/>
+    <circle cx="100" cy="80" r="50" fill="none" stroke="#B8860B" stroke-width="1.5" opacity="0.5"/>
+    <circle cx="100" cy="80" r="20" fill="none" stroke="#D4A017" stroke-width="2" opacity="0.7"/>
+    <!-- Key shaft -->
+    <rect x="93" y="145" width="14" height="180" fill="url(#gold-shine)" rx="4"/>
+    <!-- Key teeth -->
+    <rect x="107" y="260" width="35" height="12" fill="#D4A017" rx="2"/>
+    <rect x="107" y="285" width="25" height="12" fill="#D4A017" rx="2"/>
+    <rect x="107" y="310" width="40" height="12" fill="#D4A017" rx="2"/>
+  </g>
+  <!-- Decorative dots pattern -->
+  <g opacity="0.15">
+    <circle cx="130" cy="160" r="2" fill="#D4A017"/>
+    <circle cx="160" cy="160" r="2" fill="#D4A017"/>
+    <circle cx="190" cy="160" r="2" fill="#D4A017"/>
+    <circle cx="130" cy="190" r="2" fill="#D4A017"/>
+    <circle cx="160" cy="190" r="2" fill="#D4A017"/>
+    <circle cx="130" cy="220" r="2" fill="#D4A017"/>
+    <circle cx="420" cy="520" r="2" fill="#D4A017"/>
+    <circle cx="450" cy="520" r="2" fill="#D4A017"/>
+    <circle cx="480" cy="520" r="2" fill="#D4A017"/>
+    <circle cx="450" cy="550" r="2" fill="#D4A017"/>
+    <circle cx="480" cy="550" r="2" fill="#D4A017"/>
+    <circle cx="480" cy="580" r="2" fill="#D4A017"/>
+  </g>
+  <!-- Right side content -->
+  <!-- Thin horizontal line separator -->
+  <line x1="600" y1="280" x2="1180" y2="280" stroke="#B8860B" stroke-width="0.5" opacity="0.4"/>
+  <line x1="600" y1="440" x2="1180" y2="440" stroke="#B8860B" stroke-width="0.5" opacity="0.3"/>
+  <!-- Category label -->
+  <text x="600" y="250" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#D4A017" letter-spacing="4" text-transform="uppercase">GUÍA INMOBILIARIA</text>
+  <!-- Title -->
+  <text x="600" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#FAF8F5" font-weight="normal">Guía completa para</text>
+  <text x="600" y="395" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#FAF8F5" font-weight="normal">comprar vivienda</text>
+  <text x="600" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#D4A017" font-style="italic">en Tenerife · 2026</text>
+  <!-- Subtitle -->
+  <text x="600" y="490" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#FAF8F5" opacity="0.5">Precios · Trámites · Hipotecas · Municipios</text>
+  <!-- Brand footer -->
+  <rect x="0" y="660" width="1280" height="60" fill="#0D0D0D" opacity="0.8"/>
+  <line x1="0" y1="660" x2="1280" y2="660" stroke="#B8860B" stroke-width="0.5" opacity="0.3"/>
+  <text x="640" y="697" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#D4A017" opacity="0.7" letter-spacing="2">M.J. GESTIÓN INMOBILIARIA Y FINANCIERA</text>
+  <!-- Corner accents -->
+  <path d="M0,0 L60,0 L0,60 Z" fill="#B8860B" opacity="0.08"/>
+  <path d="M1280,720 L1220,720 L1280,660 Z" fill="#B8860B" opacity="0.08"/>
+</svg>

@@ -28,6 +28,15 @@ yarn-error.log*
 # local env files
 .env*.local
 
+# admin password
+src/data/admin-auth.json
+
+# claude code
+.claude/
+
+# audit files
+AUDIT-*.md
+
 # vercel
 .vercel
 

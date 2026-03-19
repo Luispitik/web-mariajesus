@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D0D0D"/>
+      <stop offset="50%" stop-color="#1A1A1A"/>
+      <stop offset="100%" stop-color="#0D0D0D"/>
+    </linearGradient>
+    <linearGradient id="gold3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A017"/>
+      <stop offset="50%" stop-color="#F4D03F"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+    <linearGradient id="gold-glow3" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#D4A017" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#B8860B" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="bar-g" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#8B6914" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#D4A017"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="1280" height="720" fill="url(#bg3)"/>
+  <line x1="0" y1="0" x2="1280" y2="0" stroke="#B8860B" stroke-width="3"/>
+  <!-- Centered glow -->
+  <ellipse cx="640" cy="350" rx="600" ry="350" fill="url(#gold-glow3)"/>
+  <!-- Central panel with chart -->
+  <rect x="340" y="100" width="600" height="420" rx="20" fill="#1A1A1A" stroke="#B8860B" stroke-width="1" opacity="0.6"/>
+  <!-- Chart inside panel -->
+  <g transform="translate(380, 140)">
+    <!-- Grid lines -->
+    <line x1="0" y1="340" x2="520" y2="340" stroke="#333" stroke-width="1"/>
+    <line x1="0" y1="0" x2="0" y2="340" stroke="#333" stroke-width="1"/>
+    <line x1="0" y1="85" x2="520" y2="85" stroke="#333" stroke-width="0.5" opacity="0.2"/>
+    <line x1="0" y1="170" x2="520" y2="170" stroke="#333" stroke-width="0.5" opacity="0.2"/>
+    <line x1="0" y1="255" x2="520" y2="255" stroke="#333" stroke-width="0.5" opacity="0.2"/>
+    <!-- Bars -->
+    <rect x="30" y="270" width="45" height="70" fill="url(#bar-g)" rx="3" opacity="0.5"/>
+    <rect x="105" y="235" width="45" height="105" fill="url(#bar-g)" rx="3" opacity="0.55"/>
+    <rect x="180" y="200" width="45" height="140" fill="url(#bar-g)" rx="3" opacity="0.6"/>
+    <rect x="255" y="160" width="45" height="180" fill="url(#bar-g)" rx="3" opacity="0.7"/>
+    <rect x="330" y="115" width="45" height="225" fill="url(#bar-g)" rx="3" opacity="0.8"/>
+    <rect x="405" y="60" width="45" height="280" fill="url(#bar-g)" rx="3" opacity="0.9"/>
+    <!-- Growth line -->
+    <polyline points="52,265 127,230 202,195 277,155 352,110 427,55" stroke="#F4D03F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="52" cy="265" r="4" fill="#F4D03F"/>
+    <circle cx="127" cy="230" r="4" fill="#F4D03F"/>
+    <circle cx="202" cy="195" r="4" fill="#F4D03F"/>
+    <circle cx="277" cy="155" r="4" fill="#F4D03F"/>
+    <circle cx="352" cy="110" r="4" fill="#F4D03F"/>
+    <circle cx="427" cy="55" r="5" fill="#F4D03F"/>
+    <!-- Arrow up at last point -->
+    <polygon points="427,30 435,45 429,45 429,55 425,55 425,45 419,45" fill="#F4D03F" opacity="0.8"/>
+    <!-- Labels -->
+    <text x="52" y="358" text-anchor="middle" font-family="Arial" font-size="11" fill="#666">2021</text>
+    <text x="127" y="358" text-anchor="middle" font-family="Arial" font-size="11" fill="#666">2022</text>
+    <text x="202" y="358" text-anchor="middle" font-family="Arial" font-size="11" fill="#666">2023</text>
+    <text x="277" y="358" text-anchor="middle" font-family="Arial" font-size="11" fill="#666">2024</text>
+    <text x="352" y="358" text-anchor="middle" font-family="Arial" font-size="11" fill="#666">2025</text>
+    <text x="427" y="358" text-anchor="middle" font-family="Arial" font-size="12" fill="#D4A017" font-weight="bold">2026</text>
+    <!-- Percentage on top of last bar -->
+    <text x="427" y="50" text-anchor="middle" font-family="Georgia" font-size="16" fill="#D4A017" font-weight="bold">+8%</text>
+  </g>
+  <!-- Decorative dots left -->
+  <g opacity="0.12">
+    <circle cx="100" cy="200" r="2" fill="#D4A017"/>
+    <circle cx="130" cy="200" r="2" fill="#D4A017"/>
+    <circle cx="160" cy="200" r="2" fill="#D4A017"/>
+    <circle cx="100" cy="230" r="2" fill="#D4A017"/>
+    <circle cx="130" cy="230" r="2" fill="#D4A017"/>
+    <circle cx="100" cy="260" r="2" fill="#D4A017"/>
+    <circle cx="1120" cy="200" r="2" fill="#D4A017"/>
+    <circle cx="1150" cy="200" r="2" fill="#D4A017"/>
+    <circle cx="1180" cy="200" r="2" fill="#D4A017"/>
+    <circle cx="1150" cy="230" r="2" fill="#D4A017"/>
+    <circle cx="1180" cy="230" r="2" fill="#D4A017"/>
+    <circle cx="1180" cy="260" r="2" fill="#D4A017"/>
+  </g>
+  <!-- Category -->
+  <text x="640" y="575" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#D4A017" letter-spacing="4">INVERSIÓN INMOBILIARIA</text>
+  <!-- Title below chart -->
+  <text x="640" y="615" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#FAF8F5">Invertir en inmuebles en Canarias</text>
+  <text x="640" y="645" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#D4A017" font-style="italic">Ventajas fiscales y oportunidades · 2026</text>
+  <!-- Brand footer -->
+  <rect x="0" y="660" width="1280" height="60" fill="#0D0D0D" opacity="0.8"/>
+  <line x1="0" y1="660" x2="1280" y2="660" stroke="#B8860B" stroke-width="0.5" opacity="0.3"/>
+  <text x="640" y="697" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#D4A017" opacity="0.7" letter-spacing="2">M.J. GESTIÓN INMOBILIARIA Y FINANCIERA</text>
+  <!-- Corner accents -->
+  <path d="M0,0 L60,0 L0,60 Z" fill="#B8860B" opacity="0.08"/>
+  <path d="M1280,720 L1220,720 L1280,660 Z" fill="#B8860B" opacity="0.08"/>
+</svg>

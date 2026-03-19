@@ -1,0 +1,439 @@
+[
+  {
+    "id": "prop-001",
+    "title": "Piso reformado en el centro de Santa Cruz",
+    "slug": "piso-reformado-en-el-centro-de-santa-cruz",
+    "operation": "venta",
+    "type": "piso",
+    "price": 189000,
+    "currency": "EUR",
+    "location": {
+      "municipality": "Santa Cruz de Tenerife",
+      "island": "Tenerife",
+      "address": "Calle Bethencourt Alfonso, 24",
+      "lat": 28.4698,
+      "lng": -16.2549
+    },
+    "features": {
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "area": 105,
+      "exterior": false,
+      "garage": false,
+      "terrace": true,
+      "balcony": false,
+      "pool": false,
+      "elevator": true,
+      "airConditioning": false,
+      "heating": false,
+      "storageRoom": false,
+      "garden": false,
+      "builtInWardrobes": false
+    },
+    "description": "Luminoso piso completamente reformado en pleno centro de Santa Cruz. Dispone de tres dormitorios, dos baños completos, salón-comedor amplio con acceso a terraza y cocina equipada. Edificio con ascensor. Orientación sur con excelentes vistas a la ciudad. Cercano a todos los servicios, comercios y transporte público.",
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=80"
+    ],
+    "featured": true,
+    "createdAt": "2025-12-15"
+  },
+  {
+    "id": "prop-002",
+    "title": "Ático con terraza en La Laguna",
+    "slug": "atico-terraza-la-laguna",
+    "operation": "venta",
+    "type": "piso",
+    "price": 245000,
+    "currency": "EUR",
+    "location": {
+      "municipality": "San Cristóbal de La Laguna",
+      "island": "Tenerife",
+      "address": "Calle Heraclio Sánchez, 8",
+      "lat": 28.4874,
+      "lng": -16.3159
+    },
+    "features": {
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "area": 90,
+      "garage": true,
+      "terrace": true,
+      "pool": false,
+      "elevator": true
+    },
+    "description": "Espectacular ático en zona residencial de La Laguna con amplia terraza de 35 m² con vistas al Teide. Dos dormitorios con armarios empotrados, dos baños, cocina independiente y plaza de garaje incluida. Comunidad con zonas ajardinadas. Ideal como primera vivienda o inversión.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80",
+      "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?w=800&q=80",
+      "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=800&q=80"
+    ],
+    "featured": true,
+    "createdAt": "2026-01-10"
+  },
+  {
+    "id": "prop-003",
+    "title": "Piso amueblado en alquiler en Güímar",
+    "slug": "piso-amueblado-alquiler-guimar",
+    "operation": "alquiler",
+    "type": "piso",
+    "price": 650,
+    "currency": "EUR",
+    "location": {
+      "municipality": "Güímar",
+      "island": "Tenerife",
+      "address": "Av. del Obispo Pérez Cáceres, 42",
+      "lat": 28.3125,
+      "lng": -16.3781
+    },
+    "features": {
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "area": 72,
+      "garage": false,
+      "terrace": false,
+      "pool": false,
+      "elevator": false
+    },
+    "description": "Piso totalmente amueblado y equipado en el centro de Güímar. Dos dormitorios, un baño, salón y cocina americana. Suelos de gres, ventanas de aluminio con doble acristalamiento. Muy buena comunicación por autopista. Disponible inmediatamente. Se requiere nómina y fianza de dos meses.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=80",
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800&q=80"
+    ],
+    "featured": false,
+    "createdAt": "2026-02-20"
+  },
+  {
+    "id": "prop-004",
+    "title": "Piso de alquiler en Adeje",
+    "slug": "piso-alquiler-adeje",
+    "operation": "alquiler",
+    "type": "piso",
+    "price": 850,
+    "currency": "EUR",
+    "location": {
+      "municipality": "Adeje",
+      "island": "Tenerife",
+      "address": "Calle Grande, 18",
+      "lat": 28.1222,
+      "lng": -16.7266
+    },
+    "features": {
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "area": 95,
+      "garage": true,
+      "terrace": true,
+      "pool": true,
+      "elevator": true
+    },
+    "description": "Amplio piso en urbanización con piscina comunitaria y plaza de garaje en el casco de Adeje. Tres dormitorios, dos baños, terraza con vistas a la montaña. Cocina independiente amueblada. Comunidad con zonas verdes, piscina y zona infantil. Cercano a colegios y supermercados.",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80",
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?w=800&q=80"
+    ],
+    "featured": false,
+    "createdAt": "2026-02-05"
+  },
+  {
+    "id": "prop-005",
+    "title": "Chalet independiente con piscina en Güímar",
+    "slug": "chalet-independiente-piscina-guimar",
+    "operation": "venta",
+    "type": "casa",
+    "price": 425000,
+    "currency": "EUR",
+    "location": {
+      "municipality": "Güímar",
+      "island": "Tenerife",
+      "address": "Camino Real de Agache",
+      "lat": 28.2995,
+      "lng": -16.385
+    },
+    "features": {
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "area": 220,
+      "garage": true,
+      "terrace": true,
+      "pool": true,
+      "elevator": false
+    },
+    "description": "Magnífico chalet independiente en parcela de 500 m² con piscina privada y jardín. Cuatro dormitorios (suite principal con vestidor y baño), tres baños, amplio salón con chimenea, cocina de diseño, lavadero y garaje para dos vehículos. Construcción de calidad con acabados premium. Vistas al mar y a la montaña.",
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80"
+    ],
+    "featured": true,
+    "createdAt": "2025-11-20"
+  },
+  {
+    "id": "prop-006",
+    "title": "Casa rural restaurada en El Rosario",
+    "slug": "casa-rural-restaurada-el-rosario",
+    "operation": "venta",
+    "type": "casa",
+    "price": 310000,
+    "currency": "EUR",
+    "location": {
+      "municipality": "El Rosario",
+      "island": "Tenerife",
+      "address": "Camino La Esperanza",
+      "lat": 28.449,
+      "lng": -16.3469
+    },
+    "features": {
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "area": 160,
+      "garage": true,
+      "terrace": true,
+      "pool": false,
+      "elevator": false
+    },
+    "description": "Encantadora casa rural completamente restaurada respetando la arquitectura canaria tradicional. Tres dormitorios, dos baños, amplio salón con techos de madera vistos, cocina rústica equipada y patio canario. Parcela de 300 m² con árboles frutales y garaje. Entorno tranquilo con excelentes vistas a la cumbre.",
+    "images": [
+      "https://images.unsplash.com/photo-1598228723793-52759bba239c?w=800&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
+    ],
+    "featured": false,
+    "createdAt": "2026-01-25"
+  },
+  {
+    "id": "prop-007",
+    "title": "Local comercial en zona prime de Santa Cruz",
+    "slug": "local-comercial-zona-prime-santa-cruz",
+    "operation": "venta",
+    "type": "local",
+    "price": 175000,
+    "currency": "EUR",
+    "location": {
+      "municipality": "Santa Cruz de Tenerife",
+      "island": "Tenerife",
+      "address": "Calle del Pilar, 12",
+      "lat": 28.4685,
+      "lng": -16.2516
+    },
+    "features": {
+      "bathrooms": 1,
+      "area": 120,
+      "garage": false,
+      "terrace": false,
+      "pool": false,
+      "elevator": false
+    },
+    "description": "Local comercial en zona de alto tránsito peatonal en el centro de Santa Cruz. Superficie diáfana de 120 m² con escaparate a calle principal, aseo adaptado y almacén. Salida de humos disponible. Ideal para hostelería, comercio o servicios profesionales. Rentabilidad garantizada por la ubicación.",
+    "images": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80",
+      "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&q=80"
+    ],
+    "featured": false,
+    "createdAt": "2026-02-10"
+  },
+  {
+    "id": "prop-008",
+    "title": "Local en alquiler junto a zona comercial",
+    "slug": "local-alquiler-zona-comercial-santa-cruz",
+    "operation": "alquiler",
+    "type": "local",
+    "price": 1200,
+    "currency": "EUR",
+    "location": {
+      "municipality": "Santa Cruz de Tenerife",
+      "island": "Tenerife",
+      "address": "Av. Tres de Mayo, 45",
+      "lat": 28.4575,
+      "lng": -16.262
+    },
+    "features": {
+      "bathrooms": 2,
+      "area": 200,
+      "garage": false,
+      "terrace": false,
+      "pool": false,
+      "elevator": false
+    },
+    "description": "Amplio local comercial de 200 m² en planta baja junto a importante zona comercial. Dos aseos, almacén trasero, instalación eléctrica renovada y aire acondicionado. Actualmente diáfano, listo para acondicionar según actividad. Excelente visibilidad y accesibilidad.",
+    "images": [
+      "https://images.unsplash.com/photo-1604328698692-f76ea9498e76?w=800&q=80"
+    ],
+    "featured": false,
+    "createdAt": "2026-03-01"
+  },
+  {
+    "id": "prop-009",
+    "title": "Terreno urbanizable en Güímar",
+    "slug": "terreno-urbanizable-guimar",
+    "operation": "venta",
+    "type": "terreno",
+    "price": 95000,
+    "currency": "EUR",
+    "location": {
+      "municipality": "Güímar",
+      "island": "Tenerife",
+      "address": "Polígono Industrial de Güímar",
+      "lat": 28.305,
+      "lng": -16.37
+    },
+    "features": {
+      "area": 450,
+      "garage": false,
+      "terrace": false,
+      "pool": false,
+      "elevator": false
+    },
+    "description": "Parcela urbanizable de 450 m² en zona de expansión de Güímar con todos los servicios (agua, luz, alcantarillado) en pie de parcela. Edificabilidad según normativa municipal vigente. Acceso rodado directo. Topografía llana, sin necesidad de movimiento de tierras. Ideal para vivienda unifamiliar o proyecto de inversión.",
+    "images": [
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80"
+    ],
+    "featured": false,
+    "createdAt": "2026-01-05"
+  },
+  {
+    "id": "prop-010",
+    "title": "Edificio de apartamentos en Santa Cruz",
+    "slug": "edificio-apartamentos-santa-cruz",
+    "operation": "venta",
+    "type": "edificio",
+    "price": 890000,
+    "currency": "EUR",
+    "location": {
+      "municipality": "Santa Cruz de Tenerife",
+      "island": "Tenerife",
+      "address": "Calle San Sebastián, 30",
+      "lat": 28.471,
+      "lng": -16.253
+    },
+    "features": {
+      "bedrooms": 12,
+      "bathrooms": 8,
+      "area": 480,
+      "garage": false,
+      "terrace": true,
+      "pool": false,
+      "elevator": true
+    },
+    "description": "Edificio completo de cuatro plantas con ocho apartamentos en funcionamiento (seis de un dormitorio y dos de dos dormitorios). Todos alquilados con contratos vigentes. Rentabilidad neta del 5,8%. Ascensor, azotea comunitaria y trasteros. Estructura en buen estado, fachada restaurada recientemente. Oportunidad de inversión en zona consolidada.",
+    "images": [
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80",
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80"
+    ],
+    "featured": true,
+    "createdAt": "2025-12-01"
+  },
+  {
+    "id": "prop-011",
+    "title": "Pisos de obra nueva en Adeje",
+    "slug": "pisos-obra-nueva-adeje",
+    "operation": "obra-nueva",
+    "type": "piso",
+    "price": 285000,
+    "currency": "EUR",
+    "location": {
+      "municipality": "Adeje",
+      "island": "Tenerife",
+      "address": "Urbanización Las Terrazas del Sur",
+      "lat": 28.12,
+      "lng": -16.73
+    },
+    "features": {
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "area": 85,
+      "garage": true,
+      "terrace": true,
+      "pool": true,
+      "elevator": true
+    },
+    "description": "Promoción de obra nueva con entrega prevista para el tercer trimestre de 2026. Viviendas de 2 y 3 dormitorios con acabados de primera calidad: suelos porcelánicos, cocina amueblada con electrodomésticos, domótica básica y aerotermia. Urbanización con piscina comunitaria, zonas verdes y plaza de garaje con punto de recarga eléctrica.",
+    "images": [
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&q=80",
+      "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800&q=80",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80"
+    ],
+    "featured": true,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "prop-012",
+    "title": "Casa con terreno en Valverde, El Hierro",
+    "slug": "casa-terreno-valverde-el-hierro",
+    "operation": "venta",
+    "type": "casa",
+    "price": 195000,
+    "currency": "EUR",
+    "location": {
+      "municipality": "Valverde",
+      "island": "El Hierro",
+      "address": "Calle Dr. Quintero",
+      "lat": 27.8068,
+      "lng": -17.9153
+    },
+    "features": {
+      "bedrooms": 3,
+      "bathrooms": 1,
+      "area": 130,
+      "garage": true,
+      "terrace": true,
+      "pool": false,
+      "elevator": false
+    },
+    "description": "Casa tradicional herreña en parcela de 600 m² en Valverde. Tres dormitorios, baño, salón, cocina y amplio patio. Garaje y cuarto de aperos. Terreno con árboles frutales y huerta. Zona tranquila con vistas al mar. Posibilidad de rehabilitación con subvención insular. Ideal como segunda residencia o turismo rural.",
+    "images": [
+      "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800&q=80",
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&q=80"
+    ],
+    "featured": false,
+    "createdAt": "2026-03-05"
+  },
+  {
+    "id": "prop-013",
+    "title": "Propiedad con terreno en La Somada, Güímar",
+    "slug": "propiedad-con-terreno-en-la-somada-guimar",
+    "operation": "venta",
+    "type": "casa",
+    "price": 85000,
+    "currency": "EUR",
+    "location": {
+      "municipality": "Güímar",
+      "island": "Tenerife",
+      "address": "La Somada, Güímar",
+      "lat": 28.318,
+      "lng": -16.392
+    },
+    "features": {
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "area": 61,
+      "plotArea": 655,
+      "floor": "Bajo",
+      "totalFloors": 1,
+      "orientation": "Suroeste",
+      "yearBuilt": 2005,
+      "condition": "A reformar",
+      "energyCert": "Exento",
+      "furnished": "Sin amueblar",
+      "communityFees": 0,
+      "exterior": true,
+      "garage": true,
+      "garageSpaces": 3,
+      "terrace": false,
+      "balcony": false,
+      "pool": false,
+      "elevator": false,
+      "airConditioning": false,
+      "heating": false,
+      "storageRoom": true,
+      "garden": true,
+      "builtInWardrobes": false
+    },
+    "description": "Propiedad con terreno en la zona de La Somada, Güímar. Parcela con construcciones existentes y espectaculares vistas panorámicas al mar y a la costa sur de Tenerife. Entorno natural de malpaís volcánico con vegetación autóctona. Acceso rodado. Consultar condiciones y características detalladas.",
+    "images": [
+      "/images/properties/propiedad-la-somada-guimar/01.jpg"
+    ],
+    "featured": false,
+    "createdAt": "2026-03-19"
+  }
+]
